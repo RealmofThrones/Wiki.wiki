@@ -1,7 +1,7 @@
 # Welcome to the wiki of the Mount & Blade II Bannerlord mod **Realm of Thrones**!
 
 
-## Version 5.5 just released and is currently available to EVERYONE! Join our [Discord](https://discord.gg/q4MPDPNk8k) for more information and be part of the community!
+## Version 6.0 just released and is currently available to EVERYONE! Join our [Discord](https://discord.gg/q4MPDPNk8k) for more information and be part of the community!
 
 In this wiki, you will find information on some of the in-game items and features of Realm of Thrones. This wiki will be a continuous work in progress. We will add to it as we see fit. 
 
